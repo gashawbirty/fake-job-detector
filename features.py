@@ -90,4 +90,4 @@ class SocialMediaClueExtractor(BaseEstimator, TransformerMixin):
                 rows.append(list(extract_clue_dict(text, has_company, has_logo).values()))
             return np.asarray(rows, dtype=np.float64)
         return np.asarray([list(extract_clue_dict(t).values()) for t in X], dtype=np.float64)
-Displaying features.py.
+return np.asarray(...)
