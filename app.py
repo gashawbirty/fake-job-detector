@@ -14,7 +14,7 @@ st.set_page_config(page_title="Fake Job Ad Detector", page_icon="🛡️", layou
 st.title("🛡️ Fake Job Advertisement Detector")
 st.caption("Paste a Telegram or Facebook job post to check risk signals and ML prediction.")
 
-artifacts_dir = Path("artifacts")
+ARTIFACTS_DIR = Path(".")
 tfidf = joblib.load(artifacts_dir / "tfidf.joblib")
 clue_extractor: SocialMediaClueExtractor = joblib.load(artifacts_dir / "clue_extractor.joblib")
 scaler = joblib.load(artifacts_dir / "scaler.joblib")
