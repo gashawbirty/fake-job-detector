@@ -60,4 +60,4 @@ if st.button("Analyze Job Post", type="primary"):
         st.table(pd.DataFrame([{"Clue": k, "Score / Count": v} for k, v in triggered.items()]))
     else:
         st.write("No obvious heuristic red flags detected.")
-Displaying app.py.
+
